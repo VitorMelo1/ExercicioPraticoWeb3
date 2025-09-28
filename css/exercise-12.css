@@ -1,0 +1,49 @@
+/* Exercise 12: Separate HTML and CSS - Background Colors */
+.exercise-12 {
+    background-color: var(--background-light);
+    padding: var(--spacing-lg);
+}
+
+.exercise-12 h3 {
+    color: var(--text-white);
+    text-align: center;
+    padding: var(--spacing-md);
+    margin: var(--spacing-sm) 0;
+    font-family: var(--font-secondary);
+    font-size: 1.2rem;
+    border-radius: var(--radius-md);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.exercise-12 .tomato {
+    background-color: #ff6347;
+}
+
+.exercise-12 .orange {
+    background-color: #ffa500;
+}
+
+.exercise-12 .dodger-blue {
+    background-color: #1e90ff;
+}
+
+.exercise-12 .medium-sea-green {
+    background-color: #3cb371;
+}
+
+.exercise-12 .gray {
+    background-color: #808080;
+}
+
+.exercise-12 .slate-blue {
+    background-color: #6a5acd;
+}
+
+.exercise-12 .violet {
+    background-color: #ee82ee;
+}
+
+.exercise-12 .light-gray {
+    background-color: #d3d3d3;
+    color: var(--primary-color); /* Mudança para melhor contraste */
+}

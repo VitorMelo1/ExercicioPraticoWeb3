@@ -1,0 +1,37 @@
+/* Exercise 11: Text Formatting */
+.exercise-11 {
+    background-color: var(--background-light);
+    padding: var(--spacing-lg);
+}
+
+.exercise-11 h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.exercise-11 p {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+}
+
+.exercise-11 b {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.exercise-11 i {
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+.exercise-11 strong {
+    font-weight: bold;
+    color: var(--primary-color);
+    background-color: rgba(52, 152, 219, 0.1);
+    padding: 2px 4px;
+    border-radius: var(--radius-sm);
+}

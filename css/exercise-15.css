@@ -1,0 +1,24 @@
+/* Exercise 15: Solid Color Background */
+.exercise-15 {
+    background-color: #3498db;
+    color: var(--text-white);
+    font-family: var(--font-secondary);
+    padding: var(--spacing-lg);
+    min-height: 100vh;
+}
+
+.exercise-15 h1 {
+    color: var(--text-white);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.exercise-15 p {
+    color: var(--text-white);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+    text-align: center;
+}

@@ -1,0 +1,25 @@
+/* Exercise 17: Gradient Background */
+.exercise-17 {
+    background: linear-gradient(135deg, #ff5733, #ffc300);
+    color: var(--text-white);
+    font-family: var(--font-secondary);
+    padding: var(--spacing-lg);
+    min-height: 100vh;
+}
+
+.exercise-17 h1 {
+    color: var(--text-white);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.exercise-17 p {
+    color: var(--text-white);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
